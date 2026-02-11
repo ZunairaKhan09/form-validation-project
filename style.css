@@ -1,0 +1,40 @@
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: Arial, sans-serif;
+}
+
+.form-card {
+    width: 400px;
+    border-radius: 15px;
+}
+
+input.success {
+    border: 2px solid green;
+}
+
+input.error {
+    border: 2px solid red;
+}
+
+.error-message {
+    color: red;
+    font-size: 13px;
+}
+
+.password-rules {
+    list-style: none;
+    padding-left: 0;
+    font-size: 13px;
+}
+
+.password-rules li {
+    color: red;
+}
+
+.password-rules li.valid {
+    color: green;
+}
+
+.toggle-password {
+    cursor: pointer;
+}
